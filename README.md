@@ -67,6 +67,8 @@ The ranking weights are judgment calls, not fitted values:
   signal predicts either one.
 - **SEC data needs care.** The fundamentals collector does not separate annual
   from quarterly figures.
+- **Department changes.** Nebius renamed departments around October 2, which
+  creates a false jump in its utilization trend.
 
 This is a research project, not investment advice.
 
