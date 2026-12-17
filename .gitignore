@@ -1,0 +1,16 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Local data and generated output
+data/*.db
+data/*.db-*
+data/raw/
+data/backups/
+data/exports/
+data/health/
+data/scheduled_task.log
+data/pipeline.lock
+reports/

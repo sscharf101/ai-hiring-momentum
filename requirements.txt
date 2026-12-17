@@ -1,0 +1,16 @@
+streamlit>=1.38
+plotly>=5.24
+pandas>=2.2
+numpy>=1.26
+httpx>=0.27
+yfinance>=0.2.54
+scipy>=1.13
+statsmodels>=0.14
+
+scikit-learn>=1.5
+
+jinja2>=3.1
+
+python-dotenv>=1.0
+
+tenacity>=9.0
