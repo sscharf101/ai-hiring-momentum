@@ -101,3 +101,13 @@ schedule daily collection on Windows, run `install_windows_task.ps1`.
 | `app.py`, `trader_reports.py` | Dashboard and email reports |
 
 Built with AI assistance (Claude).
+
+My role:
+I wanted to know whether job postings say anything about a company's expansion, revenue, or stock performance.
+
+Companies: I started with Nebius because it is publicly traded, mainly an AI infrastructure business, and has a public job board. Data center growth takes people, so hiring seemed like a plausible early signal. I added Lambda and Crusoe to show whether Nebius was hiring faster or slower than similar companies. Both are private, so they can't be used to test stock returns.
+Signals: I split roles into capacity (building), utilization (running) and commercial (selling), because a total count hides which part is growing. Some roles count in more than one group.
+Weights: The ranking uses 45% capacity, 30% utilization and 25% commercial. Claude proposed the split, and I kept it because I expected capacity hiring to come first. I never tuned it against returns.
+Collection: I collected snapshots on 129 of 156 days from July 14 to December 16, 2026.
+Testing: As of November, daily changes in Nebius's total postings had almost no relationship with its next five days of returns (correlation 0.03, 74 observations). Postings for a new UK site appeared five months after it was announced. I found no evidence of a predictive signal, but one stock over four months can't rule one out. The category signals and the ranking haven't been tested against returns.
+AI use: Claude helped debug (e.g. found a classification bug that had put nearly every role in one category) + write code and assisted in running tests. 
